@@ -1,2 +1,3 @@
-# buzzyoffice
-The BuzzyOffice website
+# BuzzyOffice
+
+The public BuzzyOffice website. Apps are under Releases.
